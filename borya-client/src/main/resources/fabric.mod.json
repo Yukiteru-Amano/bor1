@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "borya_client",
+  "version": "${version}",
+  "name": "Боря (клиентский)",
+  "description": "Боря-кот: живой напарник, который ходит за тобой на любом сервере, комментирует всё вокруг и помнит, с кем ты играл. Работает только у тебя на клиенте.",
+  "authors": ["Твой ник"],
+  "license": "All-Rights-Reserved",
+  "contributors": ["DoNila (оригинальный мод «Боря»: реплики, звуки, иконка)"],
+  "icon": "assets/borya/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.borya.BoryaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

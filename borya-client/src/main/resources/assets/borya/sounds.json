@@ -1,0 +1,57 @@
+{
+  "calm1": {
+    "sounds": [
+      "borya:calm1"
+    ]
+  },
+  "calm2": {
+    "sounds": [
+      "borya:calm2"
+    ]
+  },
+  "calm3": {
+    "sounds": [
+      "borya:calm3"
+    ]
+  },
+  "calm4": {
+    "sounds": [
+      "borya:calm4"
+    ]
+  },
+  "calm5": {
+    "sounds": [
+      "borya:calm5"
+    ]
+  },
+  "calm6": {
+    "sounds": [
+      "borya:calm6"
+    ]
+  },
+  "mad1": {
+    "sounds": [
+      "borya:mad1"
+    ]
+  },
+  "mad2": {
+    "sounds": [
+      "borya:mad2"
+    ]
+  },
+  "mad3": {
+    "sounds": [
+      "borya:mad3"
+    ]
+  },
+  "mad4": {
+    "sounds": [
+      "borya:mad4"
+    ]
+  },
+  "mad5": {
+    "sounds": [
+      "borya:mad5"
+    ]
+  }
+}
