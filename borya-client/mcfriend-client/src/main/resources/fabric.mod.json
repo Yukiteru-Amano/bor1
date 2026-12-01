@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "mcfriend_client",
+	"version": "${version}",
+	"name": "Боря на сервере",
+	"description": "Клиентская часть «Бори»: он виден только тебе, ходит рядом, помнит серверы и игроков и комментирует происходящее. Работает на любом сервере без установки мода на сервер.",
+	"authors": ["по мотивам мода «Боря» (DoNila)"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["ru.mcfriend.client.BoryaOnServers"]
+	},
+	"mixins": [
+		{ "config": "mcfriend_client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.15.11",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"mcfriend": "*"
+	}
+}

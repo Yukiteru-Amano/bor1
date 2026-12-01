@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "ru.mcfriend.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"NetworkGuard",
+		"InteractGuard",
+		"LivingEntityAccess",
+		"EntityAuthority",
+		"LivingEntityAuthority"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
