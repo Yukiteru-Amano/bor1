@@ -13,10 +13,11 @@ jobs:
           java-version: 21
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: 8.10.2
-      - run: gradle build
-        working-directory: borya-client
+          gradle-version: 9.5.0
+      - name: Build
+        run: gradle build --no-daemon
+        working-directory: borya-client/mcfriend-client
       - uses: actions/upload-artifact@v4
         with:
-          name: borya-client
-          path: borya-client/build/libs/*.jar
+          name: mcfriend-client
+          path: borya-client/mcfriend-client/build/libs/*.jar
